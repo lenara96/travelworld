@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel World — Світ подорожей</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f6;
+    color: #263b35;
+}
+
+/* Шапка сайту */
+header {
+    background: #164e45;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #c7e8d5;
+}
+
+/* Головний банер */
+.hero {
+    height: 420px;
+    background: linear-gradient(
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.35)
+    ), url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #d4a66a;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Заголовки розділів */
+section {
+    padding: 55px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #164e45;
+}
+
+/* Картки напрямків */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 290px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px 15px 5px;
+    color: #164e45;
+}
+
+.card p {
+    padding: 8px 15px 20px;
+    line-height: 1.5;
+}
+
+/* Поради */
+.tips {
+    background: #e5efe9;
+}
+
+.tips ul {
+    max-width: 700px;
+    margin: auto;
+    line-height: 2.2;
+    font-size: 17px;
+}
+
+/* Про сайт */
+.about {
+    text-align: center;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Нижня частина */
+footer {
+    background: #164e45;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+/* Для телефонів */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">✈ Travel World</div>
+
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#ukraine">Україна</a>
+        <a href="#world">Світ</a>
+        <a href="#tips">Поради</a>
+    </nav>
+</header>
+
+<!-- Головна сторінка -->
+<div class="hero" id="home">
+    <div>
+        <h1>Відкривай світ разом із нами!</h1>
+        <p>Нові місця, незабутні враження та цікаві подорожі.</p>
+        <a href="#world" class="button">Обрати подорож</a>
+    </div>
+</div>
+
+<!-- Україна -->
+<section id="ukraine">
+    <h2 class="section-title">Подорожі Україною</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=700" alt="Карпати">
+            <h3>Карпати</h3>
+            <p>Гори, ліси, водоспади та мальовнича природа. Ідеальне місце для активного відпочинку.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555990793-da11153b2473?w=700" alt="Львів">
+            <h3>Львів</h3>
+            <p>Місто з особливою атмосферою, старовинною архітектурою та затишними вуличками.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Природа">
+            <h3>Природні місця</h3>
+            <p>Відкривай мальовничі куточки України та насолоджуйся красою природи.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Світ -->
+<section id="world">
+    <h2 class="section-title">Подорожі світом</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700" alt="Париж">
+            <h3>Париж, Франція</h3>
+            <p>Ейфелева вежа, музеї та романтична атмосфера французької столиці.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=700" alt="Італія">
+            <h3>Італія</h3>
+            <p>Старовинні міста, архітектура, цікава історія та неповторні краєвиди.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=700" alt="Японія">
+            <h3>Японія</h3>
+            <p>Поєднання сучасних технологій, традиційної культури та красивої природи.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Поради -->
+<section class="tips" id="tips">
+    <h2 class="section-title">Поради мандрівникам</h2>
+
+    <ul>
+        <li>Заздалегідь плануй маршрут подорожі.</li>
+        <li>Перевіряй документи та необхідні квитки.</li>
+        <li>Обирай зручний одяг і взуття.</li>
+        <li>Дізнавайся про місцеві традиції та правила.</li>
+        <li>Дбай про власну безпеку під час подорожі.</li>
+    </ul>
+</section>
+
+<!-- Про сайт -->
+<section>
+    <h2 class="section-title">Про наш сайт</h2>
+    <div class="about">
+        <p>
+        Travel World — це сайт для тих, хто любить відкривати
+        нові місця та дізнаватися більше про світ.
+        Тут можна знайти цікаві туристичні напрямки,
+        познайомитися з визначними місцями та отримати
+        корисні поради для майбутніх подорожей.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Travel World</p>
+    <p>Світ набагато ближчий, ніж здається!</p>
+</footer>
+
+</body>
+</html>
+ 
